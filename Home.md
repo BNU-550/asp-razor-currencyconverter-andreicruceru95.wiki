@@ -67,12 +67,34 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+Client-Side Code - also known as Front End, refers to code that is interpreted by an end user device (client). This code can be used to make interactive web pages, send/request data from a server, interact with local and temporary storage, and other actions. 
+Some of the most popular languages for client-side programming are:
+<ul>
+<li>JavaScript</li>
+<li>AJAX</li>
+<li>jQuery</li>
+<li>VBScript</li>
+</ul>
+
+Server-Side Code - also known as Back End, refers to code that generates content for the web pages. 
+Client Side and Server Side communicates using the Hypertext Transfer Protocol (HTTP). When you complete an action on a web page, such as clicking a link or submitting a form, the browser sends an HTTP request to the target server. The server will process the request and reply to the browser with an HTTP response message that contains a status line to indicate whether the request succeeded.
+Some of the most popular programing languages for Server - Side are:
+<ul>
+<li>PHP</li>
+<li>Java</li>
+<li>Python</li>
+<li>Ruby on Rails</li>
+<li>C#</li>
+</ul>
+
+<hr />
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+Web application can use databases to read, write, search data upon web requests from users. Databases will automatically update web pages and eliminate the need to manually update the html code on individual pages. They also enforce data integrity by ensuring that data is collected and presented using a consistent format. 
+In addition, databases can be used to grand and limit access to data based on user roles, region, account type or other criteria.
+
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
