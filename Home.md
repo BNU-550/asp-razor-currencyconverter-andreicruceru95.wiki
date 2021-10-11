@@ -2,7 +2,7 @@
 Logbook 1 (Unit 2)
 
 
-## Task 1 (4 marks)
+# Task 1 (4 marks)
 
 Create a simple Razor Pages script which lets a user enter their name and email address into input fields, press a button, and then a message which displays their name should appear. See Unit 2 slides for the relevant walkthrough. 
 
@@ -11,7 +11,12 @@ is entered.
 
 [Application code can be found here.](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/tree/main/CurrencyConverter/CurrencyConverter)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+## Screenshots for Task 1:
+
+### Index Page - User is asked to input Name and Email Address
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Plain_View_Task1.png)
+
 
 
 ## Task 2 (4 marks)
