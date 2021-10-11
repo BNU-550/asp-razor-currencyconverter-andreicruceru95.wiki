@@ -1,8 +1,8 @@
 # ASP.NET Web Applications
 Logbook 1 (Unit 2)
+<hr />
 
-
-# Task 1 (4 marks)
+# <strong>Task 1 </strong>(4 marks)
 
 Create a simple Razor Pages script which lets a user enter their name and email address into input fields, press a button, and then a message which displays their name should appear. See Unit 2 slides for the relevant walkthrough. 
 
@@ -17,15 +17,51 @@ is entered.
 
 ![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Plain_View_Task1.png)
 
+### Index Page - Input Validation: Both fields are required
 
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Validation_All_Task1.png)
 
-## Task 2 (4 marks)
+### Index Page - Input Validation: Both fields must meet a format
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Validation_All2_Task1.png)
+
+### Index Page - The Name of the user is displayed on screen. (And redirected to Currency Converter App)
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Currency_Converter_Display_Name.png)
+
+<hr />
+
+# <strong>Task 2 </strong>(4 marks)
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
 [Application code can be found here.](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/tree/main/CurrencyConverter/CurrencyConverter)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+### Currency Converter Page - The name of the user is displayed on screen, and it is asked for an input.
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Currency_Converter_Display_Name.png)
+
+### Currency Converter Page - The user can choose from 178 unique Currencies.
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Currency_Converter_Currency_List.png)
+
+### Currency Converter Page - Validation: Amount is Required.
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Currency_Converter_Validate_Amount.png)
+
+### Currency Converter Page - Validation: Amount must be a number (greater than 1)
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Currency_Converter_Validate_Amount2.png)
+
+### Currency Converter Page - Validation: The Base Currency and Exchange Currency cannot be the same.
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Currency_Converter_Validate_Amount3.png)
+
+### Currency Converter Page - Result: Return and display live currency exchange.
+
+![1](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/blob/main/ScreenShots/Currency_Converter_Return.png)
+
+<hr />
 
 ## Question 3 (2 markS)
 
