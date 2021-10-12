@@ -98,4 +98,22 @@ _Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET 
 
 [INSERT ANSWER HERE]
 
-ASP.NET was released 2 decades ago by Microsoft as the best web framework at the time. Compared to the 
+Similarities:
+Both Web Forms and Razon Pages are Microsoft Technologies for creating fast and reliable web applications. They are both built on the ASP.NET Framework and therefore can support any programming language supported by the .NET Framework. The 2 are also part of the System.Web namespace.
+The backend of these technologies consists of 'models' also known as classes which sends and receive data using functions. Requests are made using an IIS and ASP.NET request Pipeline, sending response to the client in the form of HTML. 
+The Client-Side consists of a combination of HTML and Server-Side code working together to display object data in HTML format. Both technologies integrate with CSS and JavaScript, allowing them to work on most browser versions.
+
+Differences:
+Web Forms require uses server control for almost every action of the page, unlike Razor Pages which makes use of 2 main functions to handle HTTP Requests: OnGet() and OnPost().
+Razor Pages uses a separate design model, giving a more organised codebase and more control on the code. Web forms has no separation of concerns, and views are tightly coupled with backend models. Razor uses URL routing, while web forms is using file-based routing. 
+Razor Pages makes use of the Razor Engine, offering both the power of MVC and the simplicity of Razor Engine. The Razor syntax is smarter unlike the verbose Web Forms syntax.
+The Model binding in Razor Pages consist of a simple decoration [BindProperty] to the required object. Web Forms however associate an entity type with a data bound control.
+Server controls are exclusive to Web forms. The closest thing that Razor Pages offer are _Tag Helpers_ - used to automate the generation of HTML. These tag helpers can be used to facilitate the two-way binding of data. 
+
+Although both Web Forms and Razor Pages are separate of each other and very used today, Razor Pages was created as a better, easier way of creating Web Applications. Razor Pages and MVC pattern are great for the development of large-size applications due to its separation of concerns. This allows better maintainability and reusability, but also faster development process. Razor Pages supports the use of Asynchronous method invocation to increase application performance. Since the release of .NET Core 4.0, the framework has no Windows dependency and therefore Razor Pages can be used to create Cross-Platform Application.
+
+References: 
+<ul>
+<li></li>
+<li></li>
+</ul>
