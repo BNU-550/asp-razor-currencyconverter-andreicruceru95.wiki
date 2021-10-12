@@ -2,14 +2,11 @@
 Logbook 1 (Unit 2)
 <hr />
 
-# <strong>Task 1 </strong>(4 marks)
+# Task 1 (4 marks)
 
-Create a simple Razor Pages script which lets a user enter their name and email address into input fields, press a button, and then a message which displays their name should appear. See Unit 2 slides for the relevant walkthrough. 
+_Create a simple Razor Pages script which lets a user enter their name and email address into input fields, press a button, and then a message which displays their name should appear. See Unit 2 slides for the relevant walkthrough. Make sure that your form can only accept a valid email address and displays a suitable error message if no name is entered._
 
-Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
-is entered. 
-
-[Application code can be found here.](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/tree/main/CurrencyConverter/CurrencyConverter)
+**[Application code can be found here.](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/tree/main/CurrencyConverter/CurrencyConverter)**
 
 ## Screenshots for Task 1:
 
@@ -31,9 +28,9 @@ is entered.
 
 <hr />
 
-# <strong>Task 2 </strong>(4 marks)
+# Task 2 (4 marks)
 
-Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
+_Implement a simple currency convertor script using Razor Pages. You may hard-code the exchange rate into the script._
 
 [Application code can be found here.](https://github.com/BNU-550/asp-razor-currencyconverter-andreicruceru95/tree/main/CurrencyConverter/CurrencyConverter)
 
@@ -63,9 +60,9 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 <hr />
 
-## Question 3 (2 markS)
+# Question 3 (2 markS)
 
-Explain the difference between client-side code and server-side code.
+_Explain the difference between client-side code and server-side code._
 
 Client-Side Code - also known as Front End, refers to code that is interpreted by an end user device (client). This code can be used to make interactive web pages, send/request data from a server, interact with local and temporary storage, and other actions. 
 Some of the most popular languages for client-side programming are:
@@ -89,14 +86,16 @@ Some of the most popular programing languages for Server - Side are:
 
 <hr />
 
-## Question 4 (2 marks)
-What is the purpose of a database in a web application?
+# Question 4 (2 marks)
+_What is the purpose of a database in a web application?_
 
 Web application can use databases to read, write, search data upon web requests from users. Databases will automatically update web pages and eliminate the need to manually update the html code on individual pages. They also enforce data integrity by ensuring that data is collected and presented using a consistent format. 
 In addition, databases can be used to grand and limit access to data based on user roles, region, account type or other criteria.
 
 
-## Question 5 (4 marks)
-Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
+# Question 5 (4 marks)
+_Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)_
 
 [INSERT ANSWER HERE]
+
+ASP.NET was released 2 decades ago by Microsoft as the best web framework at the time. Compared to the 
