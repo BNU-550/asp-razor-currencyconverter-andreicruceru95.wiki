@@ -108,12 +108,16 @@ Web Forms require uses server control for almost every action of the page, unlik
 Razor Pages uses a separate design model, giving a more organised codebase and more control on the code. Web forms has no separation of concerns, and views are tightly coupled with backend models. Razor uses URL routing, while web forms is using file-based routing. 
 Razor Pages makes use of the Razor Engine, offering both the power of MVC and the simplicity of Razor Engine. The Razor syntax is smarter unlike the verbose Web Forms syntax.
 The Model binding in Razor Pages consist of a simple decoration [BindProperty] to the required object. Web Forms however associate an entity type with a data bound control.
-Server controls are exclusive to Web forms. The closest thing that Razor Pages offer are _Tag Helpers_ - used to automate the generation of HTML. These tag helpers can be used to facilitate the two-way binding of data. 
+Server controls are exclusive to Web forms. The closest thing Razor Pages offer are _Tag Helpers_ - used to automate the generation of HTML. These tag helpers can be used to facilitate the two-way binding of data. 
 
 Although both Web Forms and Razor Pages are separate of each other and very used today, Razor Pages was created as a better, easier way of creating Web Applications. Razor Pages and MVC pattern are great for the development of large-size applications due to its separation of concerns. This allows better maintainability and reusability, but also faster development process. Razor Pages supports the use of Asynchronous method invocation to increase application performance. Since the release of .NET Core 4.0, the framework has no Windows dependency and therefore Razor Pages can be used to create Cross-Platform Application.
 
 References: 
 <ul>
-<li></li>
-<li></li>
+<li>[Verma A - Benefit of using MVC](https://www.geeksforgeeks.org/benefit-of-using-mvc/)</li>
+<li>[Sachin Kalia - Similarities and Dissimilarities between MVC and Web Forms](https://www.c-sharpcorner.com/UploadFile/97fc7a/similarities-and-dissimilarities-between-mvc-and-web-forms/)</li>
+<li>[Kishan Choudhary - Difference between MVC and Web Forms](https://www.c-sharpcorner.com/article/difference-between-mvc-and-web-forms/)</li>
+<li>[Jet Brains - Basics of Razor Pages](https://www.jetbrains.com/dotnet/guide/tutorials/basics/razor-pages/)</li>
+<li>[Matthew MacDonald - Did ASP NET Web Forms need to die](https://medium.com/young-coder/did-asp-net-web-forms-need-to-die-4b7bce958aaa)</li>
+<li>[Mike Brind - Razor Pages: the Natural Successor to Web Forms](https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)</li>
 </ul>
