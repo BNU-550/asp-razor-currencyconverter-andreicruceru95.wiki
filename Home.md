@@ -92,11 +92,11 @@ _What is the purpose of a database in a web application?_
 Web application can use databases to read, write, search data upon web requests from users. Databases will automatically update web pages and eliminate the need to manually update the html code on individual pages. They also enforce data integrity by ensuring that data is collected and presented using a consistent format. 
 In addition, databases can be used to grand and limit access to data based on user roles, region, account type or other criteria.
 
+<hr />
 
 # Question 5 (4 marks)
 _Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)_
 
-[INSERT ANSWER HERE]
 
 Similarities:
 Both Web Forms and Razon Pages are Microsoft Technologies for creating fast and reliable web applications. They are both built on the ASP.NET Framework and therefore can support any programming language supported by the .NET Framework. The 2 are also part of the System.Web namespace.
@@ -110,7 +110,9 @@ Razor Pages makes use of the Razor Engine, offering both the power of MVC and th
 The Model binding in Razor Pages consist of a simple decoration [BindProperty] to the required object. Web Forms however associate an entity type with a data bound control.
 Server controls are exclusive to Web forms. The closest thing Razor Pages offer are _Tag Helpers_ - used to automate the generation of HTML. These tag helpers can be used to facilitate the two-way binding of data. 
 
-Although both Web Forms and Razor Pages are separate of each other and very used today, Razor Pages was created as a better, easier way of creating Web Applications. Razor Pages and MVC pattern are great for the development of large-size applications due to its separation of concerns. This allows better maintainability and reusability, but also faster development process. Razor Pages supports the use of Asynchronous method invocation to increase application performance. Since the release of .NET Core 4.0, the framework has no Windows dependency and therefore Razor Pages can be used to create Cross-Platform Application.
+Although both Web Forms and Razor Pages are separate of each other and very used today, Razor Pages was created as a better, easier way of creating Web Applications. Razor Pages and MVC pattern are great for the development of large-size applications due to its separation of concerns. This allows better maintainability and reusability, but also faster development process. Razor Pages supports the use of Asynchronous method invocation to increase application performance. Since the release of .NET Core 4.0, the framework has no Windows dependency and therefore Razor Pages can be used to create Cross-Platform Application. 
+Razor Pages and .NET CORE is continuously being updated, while Web Forms is no longer an option for development since .NET 5. Web Forms is supported as a legacy product and since is now an official Windows System component, its support life is tied up to the life of Windows 10 (at least until 2025).
+Therefore, Razor Pages is a more appropriate technology for modern Web Applications.
 
 References: 
 
