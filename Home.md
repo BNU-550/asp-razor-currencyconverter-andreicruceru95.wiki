@@ -113,11 +113,11 @@ Server controls are exclusive to Web forms. The closest thing Razor Pages offer 
 Although both Web Forms and Razor Pages are separate of each other and very used today, Razor Pages was created as a better, easier way of creating Web Applications. Razor Pages and MVC pattern are great for the development of large-size applications due to its separation of concerns. This allows better maintainability and reusability, but also faster development process. Razor Pages supports the use of Asynchronous method invocation to increase application performance. Since the release of .NET Core 4.0, the framework has no Windows dependency and therefore Razor Pages can be used to create Cross-Platform Application.
 
 References: 
-<ul>
-<li>[Verma A - Benefit of using MVC](https://www.geeksforgeeks.org/benefit-of-using-mvc/)</li>
-<li>[Sachin Kalia - Similarities and Dissimilarities between MVC and Web Forms](https://www.c-sharpcorner.com/UploadFile/97fc7a/similarities-and-dissimilarities-between-mvc-and-web-forms/)</li>
-<li>[Kishan Choudhary - Difference between MVC and Web Forms](https://www.c-sharpcorner.com/article/difference-between-mvc-and-web-forms/)</li>
-<li>[Jet Brains - Basics of Razor Pages](https://www.jetbrains.com/dotnet/guide/tutorials/basics/razor-pages/)</li>
-<li>[Matthew MacDonald - Did ASP NET Web Forms need to die](https://medium.com/young-coder/did-asp-net-web-forms-need-to-die-4b7bce958aaa)</li>
-<li>[Mike Brind - Razor Pages: the Natural Successor to Web Forms](https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)</li>
-</ul>
+
+
+* [Verma A - Benefit of using MVC](https://www.geeksforgeeks.org/benefit-of-using-mvc/)
+* [Sachin Kalia - Similarities and Dissimilarities between MVC and Web Forms](https://www.c-sharpcorner.com/UploadFile/97fc7a/similarities-and-dissimilarities-between-mvc-and-web-forms/)
+* [Kishan Choudhary - Difference between MVC and Web Forms](https://www.c-sharpcorner.com/article/difference-between-mvc-and-web-forms/)
+* [Jet Brains - Basics of Razor Pages](https://www.jetbrains.com/dotnet/guide/tutorials/basics/razor-pages/)
+* [Matthew MacDonald - Did ASP NET Web Forms need to die](https://medium.com/young-coder/did-asp-net-web-forms-need-to-die-4b7bce958aaa)
+* [Mike Brind - Razor Pages: the Natural Successor to Web Forms](https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)
