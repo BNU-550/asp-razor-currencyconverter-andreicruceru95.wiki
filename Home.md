@@ -1,4 +1,10 @@
 # ASP.NET Web Applications
+
+This is a Live Currency exchange application. The Currency Exchange data refreshes every 10 minutes. 
+This data is pulled from [this website](https://exchangeratesapi.io/?utm_source=apilayer_home&utm_medium=Direct&utm_campaign=apilayer_home_products) with the help of an Api Key. 
+This application offers live currency exchange data for 178 unique currencies.
+
+
 Logbook 1 (Unit 2)
 <hr />
 
